@@ -1,8 +1,11 @@
 # Welcome to the Siveron wiki
 
-Siveron is a locally operated **B2B research and outreach workspace**. It brings company discovery, evidence-based signals, reviewed contact research, company reports and approval-based campaigns together in a German/English dashboard.
+Siveron is a locally operated **B2B research and outreach workspace**. It brings
+company discovery, evidence-based signals, reviewed contact research, company
+reports and approval-based campaigns together in a German/English dashboard.
 
-Developed by **Bao Dang**, based on **Harvey by Ethan Rogers**. Application code and local modifications remain MIT-licensed; third-party licenses are preserved.
+Developed by **Bao Dang**, based on **Harvey by Ethan Rogers**. Application code
+and local modifications remain MIT-licensed; third-party licenses are preserved.
 
 ## Start here
 
@@ -17,7 +20,10 @@ Developed by **Bao Dang**, based on **Harvey by Ethan Rogers**. Application code
 
 ## Development defaults
 
-The public template contains no business configuration or service credentials. Email and LinkedIn are disabled, the daily sending limit is zero, approvals are required and the initial database sending switch is paused. Installing or opening the dashboard does not authorize outreach.
+The public template contains no business configuration or service credentials.
+Email and LinkedIn are disabled, the daily sending limit is zero, approvals are
+required and the initial database sending switch is paused. Installing or opening
+the dashboard does not authorize outreach.
 
 ## Documentation and source
 
@@ -26,4 +32,6 @@ The public template contains no business configuration or service credentials. E
 - [Engineering documentation](https://github.com/nexdevn-dot/SIveron_Hervay2.0/blob/main/docs/INDEX.md)
 - [License](https://github.com/nexdevn-dot/SIveron_Hervay2.0/blob/main/LICENSE) · [Authors](https://github.com/nexdevn-dot/SIveron_Hervay2.0/blob/main/AUTHORS.md) · [Third-party notices](https://github.com/nexdevn-dot/SIveron_Hervay2.0/blob/main/THIRD_PARTY.md)
 
-This wiki is an entry point. Versioned repository documents and implementation provide the detailed reference. Dated assessments describe their stated snapshot; they do not prove current live-service availability.
+This wiki is an entry point. Versioned repository documents and implementation
+provide the detailed reference. Dated assessments describe their stated snapshot;
+they do not prove current live-service availability.
